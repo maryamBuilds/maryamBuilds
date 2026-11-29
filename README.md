@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Sajda%20Maryam&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=builds%20things%20that%20matter&descAlignY=58&descSize=18" width="100%" />
+  <img src="./banner.svg" width="100%" alt="Sajda Maryam — animated night city banner" />
 </p>
 
 <!-- Typing animation -->
@@ -31,6 +31,20 @@ const sajda = {
 ```
 
 ### 🛠️ Tech Stack
+
+```yaml
+Languages:
+  - C++, TypeScript, JavaScript
+
+Web:
+  - HTML, CSS, React, Node.js
+
+Concepts:
+  - OOP, File Handling, CRUD, Authentication, AI-powered apps
+
+Tools:
+  - Git, GitHub, VS Code
+```
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,ts,js,html,css,react,nodejs,git,github,vscode&perline=10" />
